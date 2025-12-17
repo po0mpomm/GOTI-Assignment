@@ -29,11 +29,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Sticky Header Effect
     const header = document.getElementById('header');
+
+    // Initial check
+    if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+    }
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
-            header.style.boxShadow = "0 4px 6px -1px rgba(0, 0, 0, 0.1)";
+            header.classList.add('scrolled');
         } else {
-            header.style.boxShadow = "none";
+            header.classList.remove('scrolled');
         }
     });
 

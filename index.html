@@ -4,253 +4,441 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GOTI - Modern E-Commerce</title>
-    <!-- Google Fonts: Inter -->
+    <title>KILANGI - Pure Gold & Silver</title>
+    <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <!-- Ionicons for Icons -->
+    <!-- Ionicons -->
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header id="header">
-        <div class="container header-inner">
-            <!-- Mobile Menu Toggle -->
-            <button id="mobile-menu-toggle" aria-label="Toggle menu">
-                <ion-icon name="menu-outline"></ion-icon>
-            </button>
+    <!-- Top Notification Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <span style="width: 60px;"></span>
+            <p>Step into Sparkle – Pure Gold & Silver Await</p>
+            <div class="top-socials">
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header>
+        <div class="container header-main">
+            <!-- Search -->
+            <div class="search-wrapper">
+                <div class="search-box">
+                    <span>Search for Earrings..</span>
+                    <ion-icon name="search-outline"></ion-icon>
+                </div>
+            </div>
 
             <!-- Logo -->
-            <a href="#" class="logo">GOTI<span class="dot">.</span></a>
-
-            <!-- Desktop Nav -->
-            <nav class="desktop-nav">
-                <ul class="nav-list">
-                    <li><a href="#" class="active">Home</a></li>
-                    <li><a href="#">Shop</a></li>
-                    <li><a href="#">Collection</a></li>
-                    <li><a href="#">Pages</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
-            </nav>
+            <div class="logo-wrapper">
+                <a href="#" class="brand-logo">
+                    <img src="assets/logo.png" alt="KILANGI" class="actual-logo">
+                </a>
+            </div>
 
             <!-- Icons -->
-            <div class="header-icons">
-                <a href="#" aria-label="Search"><ion-icon name="search-outline"></ion-icon></a>
-                <a href="#" aria-label="Account"><ion-icon name="person-outline"></ion-icon></a>
-                <a href="#" aria-label="Cart" class="cart-icon">
-                    <ion-icon name="cart-outline"></ion-icon>
-                    <span class="cart-count">0</span>
-                </a>
+            <div class="header-actions">
+                <a href="#"><ion-icon name="heart-outline"></ion-icon></a>
+                <a href="#"><ion-icon name="person-outline"></ion-icon></a>
+                <a href="#"><ion-icon name="bag-outline"></ion-icon></a>
             </div>
         </div>
     </header>
 
-    <!-- Mobile Menu Overlay -->
-    <div class="mobile-menu-overlay" id="mobile-menu">
-        <div class="mobile-menu-header">
-            <span class="logo">GOTI.</span>
-            <button id="close-menu"><ion-icon name="close-outline"></ion-icon></button>
-        </div>
-        <ul class="mobile-nav-list">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Shop</a></li>
-            <li><a href="#">Collection</a></li>
-            <li><a href="#">Pages</a></li>
+    <!-- Navigation Bar -->
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="#">All Jewellery</a></li>
+            <li><a href="#">Gold</a></li>
+            <li><a href="#">Silver</a></li>
+            <li><a href="#">Gifting</a></li>
+            <li><a href="#">About Us</a></li>
             <li><a href="#">Contact</a></li>
         </ul>
-    </div>
+    </nav>
 
     <main>
         <!-- Hero Section -->
         <section id="hero">
-            <div class="hero-bg">
-                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop"
-                    alt="Hero Background">
-            </div>
-            <div class="container hero-content">
-                <span class="subtitle">New Collection 2025</span>
-                <h1>Discover <br> Your Style</h1>
-                <p>Explore our curated selection of premium apparel designed for the modern individual.</p>
-                <a href="#" class="btn btn-primary">Shop Now</a>
-            </div>
-        </section>
-
-        <!-- Categories Section -->
-        <section id="categories" class="section-padding">
-            <div class="container">
-                <div class="category-grid">
-                    <div class="category-card">
-                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop"
-                            alt="Women">
-                        <div class="category-content">
-                            <h3>Women</h3>
-                            <a href="#" class="link-btn">Explore <ion-icon name="arrow-forward-outline"></ion-icon></a>
-                        </div>
+            <div class="hero-split">
+                <div class="hero-left">
+                    <div class="hero-text-content">
+                        <h1>Because You Deserve to <br> Feel <em>Timeless.</em></h1>
+                        <p>Each piece is thoughtfully designed to celebrate your individuality — blending modern
+                            elegance with lasting craftsmanship.</p>
+                        <a href="#" class="btn">Explore the Elegance <ion-icon
+                                name="arrow-forward-outline"></ion-icon></a>
                     </div>
-                    <div class="category-card">
-                        <img src="https://images.unsplash.com/photo-1488161628813-99c974fc5b11?q=80&w=1000&auto=format&fit=crop"
-                            alt="Men">
-                        <div class="category-content">
-                            <h3>Men</h3>
-                            <a href="#" class="link-btn">Explore <ion-icon name="arrow-forward-outline"></ion-icon></a>
-                        </div>
-                    </div>
-                    <div class="category-card">
-                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1000&auto=format&fit=crop"
-                            alt="Accessories">
-                        <div class="category-content">
-                            <h3>Accessories</h3>
-                            <a href="#" class="link-btn">Explore <ion-icon name="arrow-forward-outline"></ion-icon></a>
-                        </div>
-                    </div>
+                </div>
+                <div class="hero-right">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=2070&auto=format&fit=crop"
+                        alt="Model">
                 </div>
             </div>
         </section>
 
-        <!-- Featured Products -->
-        <section id="featured" class="section-padding">
+        <!-- USP Section -->
+        <section class="usb-bar">
+            <div class="container usb-grid">
+                <div class="usb-item">
+                    <span>Anti - Fade Polish</span>
+                </div>
+                <div class="usb-item">
+                    <span><ion-icon name="sparkles-outline"></ion-icon> Timeless Design</span>
+                </div>
+                <div class="usb-item">
+                    <span><ion-icon name="leaf-outline"></ion-icon> Lightweight Comfort</span>
+                </div>
+                <div class="usb-item">
+                    <span><ion-icon name="shapes-outline"></ion-icon> Modern Minimal</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bestsellers Section -->
+        <section class="bestsellers section-padding">
             <div class="container">
-                <div class="section-header">
-                    <h2>Featured Products</h2>
-                    <p>Top picks for this season</p>
+                <h2 class="section-title">Explore Our <em>Timeless Bestseller</em></h2>
+
+                <div class="category-pills">
+                    <button class="pill active">Rings</button>
+                    <button class="pill">Earrings</button>
+                    <button class="pill">Pendants</button>
+                    <button class="pill">Bracelets</button>
+                    <button class="pill">Bangles</button>
                 </div>
 
                 <div class="product-grid">
                     <!-- Product 1 -->
                     <div class="product-card">
-                        <div class="product-image">
-                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop"
-                                alt="Red Nike Shoes">
-                            <span class="badge">New</span>
-                            <div class="product-actions">
-                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
-                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                        <div class="prod-img">
+                            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600&auto=format&fit=crop"
+                                alt="Golden Bracelet">
+                        </div>
+                        <div class="prod-details">
+                            <h3>Twisted Petal Gold Bracelet</h3>
+                            <div class="price-row">
+                                <span class="current-price">₹79,904</span>
+                                <span class="old-price">₹99,904</span>
+                            </div>
+                            <div class="color-swatches">
+                                <span class="swatch gold"></span>
+                                <span class="swatch silver"></span>
                             </div>
                         </div>
-                        <div class="product-info">
-                            <h3>Classic Red Sneakers</h3>
-                            <span class="price">$120.00</span>
-                            <button class="add-to-cart-btn">Add to Cart</button>
-                        </div>
                     </div>
-
                     <!-- Product 2 -->
                     <div class="product-card">
-                        <div class="product-image">
-                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000&auto=format&fit=crop"
-                                alt="White Tee">
-                            <div class="product-actions">
-                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
-                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                        <div class="prod-img">
+                            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=600&auto=format&fit=crop"
+                                alt="Diamond Ring">
+                        </div>
+                        <div class="prod-details">
+                            <h3>Radiant Solitaire Ring</h3>
+                            <div class="price-row">
+                                <span class="current-price">₹45,000</span>
+                                <span class="old-price">₹55,000</span>
                             </div>
                         </div>
-                        <div class="product-info">
-                            <h3>Essential White Tee</h3>
-                            <span class="price">$35.00</span>
-                            <button class="add-to-cart-btn">Add to Cart</button>
-                        </div>
                     </div>
-
                     <!-- Product 3 -->
                     <div class="product-card">
-                        <div class="product-image">
-                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop"
-                                alt="Headphones">
-                            <span class="badge sale">-20%</span>
-                            <div class="product-actions">
-                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
-                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                        <div class="prod-img">
+                            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=600&auto=format&fit=crop"
+                                alt="Pearl Earrings">
+                        </div>
+                        <div class="prod-details">
+                            <h3>Luminous Pearl Drop Earrings</h3>
+                            <div class="price-row">
+                                <span class="current-price">₹24,500</span>
+                                <span class="old-price">₹30,000</span>
+                            </div>
+                            <div class="color-swatches">
+                                <span class="swatch gold"></span>
+                                <span class="swatch silver"></span>
                             </div>
                         </div>
-                        <div class="product-info">
-                            <h3>Wireless Headphones</h3>
-                            <span class="price"><span class="old-price">$250.00</span> $200.00</span>
-                            <button class="add-to-cart-btn">Add to Cart</button>
-                        </div>
                     </div>
+                </div>
 
-                    <!-- Product 4 -->
-                    <div class="product-card">
-                        <div class="product-image">
-                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=1000&auto=format&fit=crop"
-                                alt="Sunglasses">
-                            <div class="product-actions">
-                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
-                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
-                            </div>
-                        </div>
-                        <div class="product-info">
-                            <h3>Designer Sunglasses</h3>
-                            <span class="price">$150.00</span>
-                            <button class="add-to-cart-btn">Add to Cart</button>
-                        </div>
-                    </div>
+                <div class="center-btn-wrapper">
+                    <a href="#" class="btn btn-dark">Shop Bestsellers <ion-icon
+                            name="arrow-forward-outline"></ion-icon></a>
                 </div>
             </div>
         </section>
 
-        <!-- Newsletter -->
-        <section id="newsletter">
+        <!-- Lab Grown Banner (NEW) -->
+        <section class="lab-grown-banner">
+            <div class="lab-content">
+                <h2>Introducing <em>Lab Grown</em> <br> Silver and Gold</h2>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-white">Shop Gold and Silver <ion-icon
+                            name="arrow-forward-outline"></ion-icon></a>
+                </div>
+            </div>
+            <!-- Background Image handled in CSS -->
+        </section>
+
+        <!-- Explore Collection (NEW) -->
+        <section class="collection section-padding">
             <div class="container">
-                <div class="newsletter-content">
-                    <h2>Join Our Newsletter</h2>
-                    <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
-                    <form class="newsletter-form">
-                        <input type="email" placeholder="Enter your email address" required>
-                        <button type="submit" class="btn btn-dark">Subscribe</button>
-                    </form>
+                <h2 class="section-title">Explore Our <em>Collection</em></h2>
+                <div class="collection-row">
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=400&auto=format&fit=crop"
+                            alt="Rings">
+                        <span>Rings</span>
+                    </div>
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=400&auto=format&fit=crop"
+                            alt="Earrings">
+                        <span>Earrings</span>
+                    </div>
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1599643478518-17488fbbcd75?q=80&w=400&auto=format&fit=crop"
+                            alt="Pendants">
+                        <span>Pendants</span>
+                    </div>
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=400&auto=format&fit=crop"
+                            alt="Bracelets">
+                        <span>Bracelets</span>
+                    </div>
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=400&auto=format&fit=crop"
+                            alt="Necklace">
+                        <span>Necklace</span>
+                    </div>
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1602751584552-8ba42d52e249?q=80&w=400&auto=format&fit=crop"
+                            alt="Bangles">
+                        <span>Bangles</span>
+                    </div>
+                    <div class="col-item">
+                        <img src="https://images.unsplash.com/photo-1576158189894-067e60d8e230?q=80&w=400&auto=format&fit=crop"
+                            alt="Accessories">
+                        <span>Accessories</span>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <!-- Gifts That Celebrate (NEW) -->
+        <section class="gifts-celebrate section-padding bg-beige">
+            <div class="container text-center">
+                <h2 class="section-title">Gifts That <em>Celebrate Every Moment</em></h2>
+                <p class="section-sub">Varius velit platea quis pellentesque mi et imperdiet. dolor sit amet
+                    consectetur.</p>
+
+                <div class="celebrate-grid">
+                    <div class="celebrate-item">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800&auto=format&fit=crop"
+                            alt="Anniversary">
+                        <div class="celebrate-overlay">
+                            <h3>Anniversary</h3>
+                        </div>
+                    </div>
+                    <div class="celebrate-item">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de3c9a59af57?q=80&w=800&auto=format&fit=crop"
+                            alt="Birthday">
+                        <div class="celebrate-overlay">
+                            <h3>Birthday</h3>
+                        </div>
+                    </div>
+                    <div class="celebrate-item">
+                        <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=800&auto=format&fit=crop"
+                            alt="Wedding">
+                        <div class="celebrate-overlay">
+                            <h3>Wedding</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gift Notes Section (Refined) -->
+        <section class="gift-notes section-padding">
+            <div class="container text-center">
+                <h2 class="section-title">Make It <em>Extra Special</em> with Personalised <br> Gift Notes</h2>
+                <div class="gift-grid refined">
+                    <div class="gift-card">
+                        <img src="https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?q=80&w=600&auto=format&fit=crop"
+                            alt="Under 10k">
+                        <a href="#" class="btn btn-outline">Shop Under ₹10000</a>
+                    </div>
+                    <div class="gift-card">
+                        <img src="https://images.unsplash.com/photo-1602751584552-8ba42d52e249?q=80&w=600&auto=format&fit=crop"
+                            alt="Under 20k">
+                        <a href="#" class="btn btn-outline">Shop Under ₹20000</a>
+                    </div>
+                    <div class="gift-card">
+                        <img src="https://images.unsplash.com/photo-1589128040253-19ec1540d531?q=80&w=600&auto=format&fit=crop"
+                            alt="Under 30k">
+                        <a href="#" class="btn btn-outline">Shop Under ₹30000</a>
+                    </div>
+                    <div class="gift-card">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600&auto=format&fit=crop"
+                            alt="Gift Cards">
+                        <a href="#" class="btn btn-outline">E-Gift Cards</a>
+                    </div>
+        </section>
+
+    </main>
+
+    <!-- Our Ethos Section -->
+    <section class="ethos-section section-padding bg-beige">
+        <div class="container ethos-split">
+            <div class="ethos-img">
+                <img src="https://images.unsplash.com/photo-1626784215021-2e39ccf971cd?q=80&w=1000&auto=format&fit=crop"
+                    alt="Ethos Image">
+            </div>
+            <div class="ethos-content">
+                <span class="eyebrow">OUR ETHOS</span>
+                <h2>Every Shape. <br> Every <em>Sparkle.</em></h2>
+                <p>Every piece we create is a blend of artistry and awareness handcrafted with precision, guided by
+                    purpose.</p>
+                <p>From ethically sourced materials to sustainable processes, we believe true beauty shines brightest
+                    when it’s made responsibly.</p>
+                <a href="#" class="btn btn-dark">Know More <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features (Not Just A Trend) -->
+    <section class="features-section section-padding bg-beige">
+        <div class="container text-center">
+            <h2 class="section-title">Not Just A Trend. It's <br> The <em>Future.</em></h2>
+            <p class="section-sub">Our lab-grown gold and silver jewellery is crafted with the same brilliance and
+                purity as mined metals without the compromise.</p>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <ion-icon name="diamond-outline"></ion-icon>
+                    <h4>925 Sterling Silver</h4>
+                </div>
+                <div class="feature-item">
+                    <ion-icon name="ribbon-outline"></ion-icon>
+                    <h4>Certified Diamonds</h4>
+                </div>
+                <div class="feature-item">
+                    <ion-icon name="earth-outline"></ion-icon>
+                    <h4>Ethical Sourcing</h4>
+                </div>
+                <div class="feature-item">
+                    <ion-icon name="create-outline"></ion-icon>
+                    <h4>Customisable Designs</h4>
+                </div>
+                <div class="feature-item">
+                    <ion-icon name="medal-outline"></ion-icon>
+                    <h4>BIS Hallmark</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <h2 class="section-title">Voices of Our <em>Happy Customer</em></h2>
+            <p class="section-sub text-center">Every piece we create carries a story but nothing shines brighter than
+                the words of those who wear them.</p>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop"
+                        alt="Customer">
+                    <div class="stars">★★★★★</div>
+                    <h3>"So pretty!"</h3>
+                    <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love!</p>
+                    <span class="customer-name">- Ananya Sharma</span>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop"
+                        alt="Customer">
+                    <div class="stars">★★★★★</div>
+                    <h3>"Stunning!"</h3>
+                    <p>The craftsmanship is stunning. It feels so premium and goes well with every outfit.</p>
+                    <span class="customer-name">- Rahul Verma</span>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=400&auto=format&fit=crop"
+                        alt="Customer">
+                    <div class="stars">★★★★★</div>
+                    <h3>"Best Purchase!"</h3>
+                    <p>Truly timeless designs. I bought this for my sister's wedding and she adored it!</p>
+                    <span class="customer-name">- Priya Patel</span>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+                        alt="Customer">
+                    <div class="stars">★★★★★</div>
+                    <h3>"Loved it!"</h3>
+                    <p>Excellent quality and fast delivery. The packaging was also very elegant.</p>
+                    <span class="customer-name">- Aman Gupta</span>
+                </div>
+            </div>
+
+            <div class="center-btn-wrapper" style="margin-top: 2rem;">
+                <a href="#" class="btn btn-dark">Read More Review <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+        </div>
+    </section>
+
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="main-footer">
         <div class="container footer-grid">
-            <div class="footer-col">
-                <span class="logo">GOTI.</span>
-                <p>Premium fashion for the modern era. Quality meets style.</p>
-                <div class="social-links">
-                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-                </div>
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">
+                    <img src="assets/logo.png" alt="KILANGI" style="filter: brightness(0) invert(1);">
+                </a>
+                <p>Kilangi Jewellery is a premium brand specializing in exquisite silver and gold jewellery.</p>
             </div>
             <div class="footer-col">
-                <h4>Shop</h4>
+                <h4>OUR COLLECTION</h4>
                 <ul>
-                    <li><a href="#">Men's Collection</a></li>
-                    <li><a href="#">Women's Collection</a></li>
-                    <li><a href="#">Accessories</a></li>
-                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Earrings</a></li>
+                    <li><a href="#">Pendants</a></li>
+                    <li><a href="#">Bracelets</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Company</h4>
+                <h4>QUICK LINKS</h4>
                 <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">All Jewellery</a></li>
+                    <li><a href="#">Gold</a></li>
+                    <li><a href="#">Silver</a></li>
+                    <li><a href="#">Gifting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>POLICIES</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
                     <li><a href="#">Privacy Policy</a></li>
                 </ul>
             </div>
-            <div class="footer-col">
-                <h4>Contact</h4>
-                <ul>
-                    <li><a href="#">support@goti.com</a></li>
-                    <li><a href="#">+1 (555) 123-4567</a></li>
-                    <li><a href="#">NY, USA</a></li>
-                </ul>
-            </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 GOTI Store. All Rights Reserved.</p>
+        <div class="footer-bottom container">
+            <p>© 2024 Kilangi. All Rights Reserved.</p>
         </div>
     </footer>
 
