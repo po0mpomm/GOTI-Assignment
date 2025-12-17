@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOTI - Modern E-Commerce</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-toggle" aria-label="Toggle menu">
+                <ion-icon name="menu-outline"></ion-icon>
+            </button>
+
+            <!-- Logo -->
+            <a href="#" class="logo">GOTI<span class="dot">.</span></a>
+
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Collection</a></li>
+                    <li><a href="#">Pages</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Icons -->
+            <div class="header-icons">
+                <a href="#" aria-label="Search"><ion-icon name="search-outline"></ion-icon></a>
+                <a href="#" aria-label="Account"><ion-icon name="person-outline"></ion-icon></a>
+                <a href="#" aria-label="Cart" class="cart-icon">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="logo">GOTI.</span>
+            <button id="close-menu"><ion-icon name="close-outline"></ion-icon></button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Collection</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop"
+                    alt="Hero Background">
+            </div>
+            <div class="container hero-content">
+                <span class="subtitle">New Collection 2025</span>
+                <h1>Discover <br> Your Style</h1>
+                <p>Explore our curated selection of premium apparel designed for the modern individual.</p>
+                <a href="#" class="btn btn-primary">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="section-padding">
+            <div class="container">
+                <div class="category-grid">
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop"
+                            alt="Women">
+                        <div class="category-content">
+                            <h3>Women</h3>
+                            <a href="#" class="link-btn">Explore <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1488161628813-99c974fc5b11?q=80&w=1000&auto=format&fit=crop"
+                            alt="Men">
+                        <div class="category-content">
+                            <h3>Men</h3>
+                            <a href="#" class="link-btn">Explore <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1000&auto=format&fit=crop"
+                            alt="Accessories">
+                        <div class="category-content">
+                            <h3>Accessories</h3>
+                            <a href="#" class="link-btn">Explore <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="featured" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Products</h2>
+                    <p>Top picks for this season</p>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop"
+                                alt="Red Nike Shoes">
+                            <span class="badge">New</span>
+                            <div class="product-actions">
+                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
+                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Classic Red Sneakers</h3>
+                            <span class="price">$120.00</span>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000&auto=format&fit=crop"
+                                alt="White Tee">
+                            <div class="product-actions">
+                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
+                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Essential White Tee</h3>
+                            <span class="price">$35.00</span>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1000&auto=format&fit=crop"
+                                alt="Headphones">
+                            <span class="badge sale">-20%</span>
+                            <div class="product-actions">
+                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
+                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Wireless Headphones</h3>
+                            <span class="price"><span class="old-price">$250.00</span> $200.00</span>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=1000&auto=format&fit=crop"
+                                alt="Sunglasses">
+                            <div class="product-actions">
+                                <button aria-label="Quick View"><ion-icon name="eye-outline"></ion-icon></button>
+                                <button aria-label="Add to Wishlist"><ion-icon name="heart-outline"></ion-icon></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Designer Sunglasses</h3>
+                            <span class="price">$150.00</span>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Join Our Newsletter</h2>
+                    <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-dark">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <span class="logo">GOTI.</span>
+                <p>Premium fashion for the modern era. Quality meets style.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Men's Collection</a></li>
+                    <li><a href="#">Women's Collection</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="#">support@goti.com</a></li>
+                    <li><a href="#">+1 (555) 123-4567</a></li>
+                    <li><a href="#">NY, USA</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 GOTI Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
